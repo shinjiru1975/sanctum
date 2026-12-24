@@ -1,3 +1,16 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Remove the dotted grid background on .canvas pages and embeds
+.canvas-container,
+.canvas-viewport,
+[data-quartz-plugin="canvas-page"] .canvas-wrapper {
+  background-image: none !important;
+  background-color: var(--light); // Keeps your theme's solid background color
+}
+
+// Hide SVG-based dot patterns if your theme/plugin version uses an SVG grid
+svg.canvas-background {
+  display: none !important;
+}
